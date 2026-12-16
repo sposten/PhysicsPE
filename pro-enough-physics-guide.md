@@ -135,6 +135,7 @@ Until May 2019, the kilogram was literally a platinum-iridium cylinder in a vaul
 | Boltzmann constant $k_B$ | 1.380 649 × 10⁻²³ J/K |
 | Avogadro constant $N_A$ | 6.022 140 76 × 10²³ mol⁻¹ |
 | caesium hyperfine frequency | 9 192 631 770 Hz |
+| luminous efficacy $K_{\text{cd}}$ (at 540 THz) | 683 lm/W |
 
 Others, like the gravitational constant $G \approx 6.674 \times 10^{-11}\ \text{N·m}^2/\text{kg}^2$, are measured and only known to a few digits.
 
