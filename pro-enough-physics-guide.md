@@ -765,7 +765,7 @@ no drag:   range 91.7 m
 
 The **event** function stops the integration when $y$ crosses zero going down. We'll reuse exactly this pattern for the rocket's apogee.
 
-> **Try It Yourself (12 mins):** (a) Halve `dt` in the orbit code and re-run. How much does plain Euler's energy drift shrink? Compare with semi-implicit Euler at the original step. (b) In the baseball code, find the launch angle that gives the longest range with drag. Hint: loop over angles from 30° to 50°. It's less than 45°.
+> **Try It Yourself (12 mins):** (a) Halve `dt` (and double `steps` to keep the total time at 10 years) in the orbit code and re-run. How much does plain Euler's energy drift shrink? Compare with semi-implicit Euler at the original step. (b) In the baseball code, find the launch angle that gives the longest range with drag. Hint: loop over angles from 30° to 50°. It's less than 45°.
 
 ## Part 3: Vibrations, Waves, Fluids, and Heat
 
