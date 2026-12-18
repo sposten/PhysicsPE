@@ -1349,7 +1349,7 @@ Model rocketry has a good safety record because hobbyists follow written safety 
 
 #### Reading a Motor
 
-Model rocket motors are labeled with a code like **C6-5**: the letter is the **total impulse** class, the first number is the average thrust in newtons, and the last number is the delay in seconds between burnout and the ejection charge. Each letter doubles the impulse range of the one before: an A motor delivers 1.26–2.50 N·s, B up to 5.00, C up to 10.00, D up to 20.00, and so on. A C motor can do roughly twice the work of a B.
+Model rocket motors are labeled with a code like **C6-5**: the letter is the **total impulse** class, the first number is the average thrust in newtons, and the last number is the delay in seconds between burnout and the ejection charge. Each letter doubles the impulse range of the one before: an A motor delivers 1.26–2.50 N·s, B up to 5.00, C up to 10.00, D up to 20.00, and so on. A C motor delivers roughly twice the total impulse (momentum push) of a B.
 
 Certification agencies test-fire motors and publish the **thrust curve** (force against time); community sites such as ThrustCurve.org collect them.
 
