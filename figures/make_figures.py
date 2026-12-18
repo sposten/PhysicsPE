@@ -117,7 +117,7 @@ def fig_orbits():
         ax.plot(p[:, 0], p[:, 1], color=c, lw=1.2)
         ax.plot(0, 0, "o", color="#f59e0b", ms=10)
         ax.set_aspect("equal")
-        ax.set_xlim(-2.6, 2.6); ax.set_ylim(-2.6, 2.6)
+        ax.set_xlim(-3.4, 3.4); ax.set_ylim(-3.4, 3.4)
         ax.set_xlabel("x (AU)")
         ax.set_title(t + " (10 years)", color=c, fontsize=11)
     axs[0].set_ylabel("y (AU)")
