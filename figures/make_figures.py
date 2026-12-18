@@ -84,7 +84,7 @@ def fig_incline():
     arrow(ax, c, c + np.array([0, -2.6]), INK, "$mg$", (0.45, 0))
     arrow(ax, c, c + n * 2.4, BLUE, "$N$", (0.25, 0.25))
     arrow(ax, c, c - u * 2.2, GREEN, "$f$ (friction)", (0.2, 0.75))
-    ax.plot([c[0], c[0] + 2.6 * np.sin(th) * np.cos(th)], [c[1], c[1] - 2.6 * np.cos(th)**2], ls=":", color=GRAY)
+    ax.plot([c[0], c[0] - 2.6 * np.sin(th) * np.cos(th)], [c[1], c[1] - 2.6 * np.cos(th)**2], ls=":", color=GRAY)
     ax.text(L - 2.0, 0.35, r"$\theta$", fontsize=13)
     ax.text(0.4, -0.9, "Weight splits into $mg\\sin\\theta$ along the slope and $mg\\cos\\theta$ into it.",
             fontsize=10, color=INK)
