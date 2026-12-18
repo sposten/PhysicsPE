@@ -1955,8 +1955,8 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 - **Conservation law:** a quantity (energy, momentum, charge) whose total never changes in an isolated system.
 - **Continuity equation:** $A_1v_1 = A_2v_2$ for incompressible flow.
 - **COP (coefficient of performance):** heat moved per unit of work for a heat pump or refrigerator.
-- **Coulomb's law:** force between charges, $kq_1q_2/r^2$.
 - **Coulomb (C), volt (V), farad (F), hertz (Hz):** SI units of charge, potential, capacitance and frequency.
+- **Coulomb's law:** force between charges, $kq_1q_2/r^2$.
 - **Covariance matrix:** fit output whose diagonal gives parameter variances.
 - **Critical angle:** angle beyond which total internal reflection occurs.
 - **Cross product:** vector product perpendicular to both inputs, size $AB\sin\theta$.
@@ -1981,11 +1981,11 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 - **Efficiency ($\eta$):** useful output energy divided by input.
 - **Ejection charge:** small charge in a model motor that deploys the recovery system.
 - **Elastic collision:** collision conserving kinetic energy.
-- **Electron, proton, neutron:** the particles of atoms; charges $-e$, $+e$ and 0.
-- **Escape speed:** launch speed needed to leave a body's gravity for good.
 - **Electric field ($E$):** force per unit charge, N/C or V/m.
+- **Electron, proton, neutron:** the particles of atoms; charges $-e$, $+e$ and 0.
 - **Electron-volt (eV):** energy gained by an electron through 1 V.
 - **Entropy ($S$):** measure of the number of microscopic arrangements; never decreases in isolation.
+- **Escape speed:** launch speed needed to leave a body's gravity for good.
 - **Euler's method:** simplest step-by-step numerical integration.
 - **Event (solve_ivp):** a function that stops or flags a simulation when it crosses zero.
 
@@ -2002,8 +2002,8 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 ### G
 - **Gauge pressure:** pressure above atmospheric.
 - **Generator, electric motor, commutator:** machines converting motion to electricity and back; the switch that flips a motor's current each half turn.
-- **Geostationary orbit:** orbit with a one-sidereal-day period, fixed over one spot.
 - **GeoGebra:** free graphing and geometry software.
+- **Geostationary orbit:** orbit with a one-sidereal-day period, fixed over one spot.
 - **GPS (Global Positioning System):** satellite navigation that corrects for relativity.
 - **Gravitational constant ($G$):** constant in Newton's law of gravitation.
 
@@ -2039,9 +2039,9 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 
 ### L
 - **Latent heat:** energy to change phase without changing temperature.
-- **LED (light-emitting diode):** semiconductor light source with a fixed forward voltage drop.
 - **Launch rod / rail:** guide that keeps a rocket straight until its fins work.
 - **Least squares:** fitting by minimizing squared residuals.
+- **LED (light-emitting diode):** semiconductor light source with a fixed forward voltage drop.
 - **Lenz's law:** induced current opposes the change causing it.
 - **Limiting case:** an extreme parameter value used to test a formula.
 - **Lorentz factor ($\gamma$):** relativity's stretch factor.
@@ -2054,8 +2054,8 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 - **Moment of inertia ($I$):** rotational counterpart of mass.
 - **Momentum ($p$):** mass times velocity.
 - **Monte Carlo:** estimating results by random sampling.
-- **Muon:** short-lived heavy cousin of the electron.
 - **Multimeter:** handheld meter for voltage, current and resistance.
+- **Muon:** short-lived heavy cousin of the electron.
 
 ### N
 - **NAR (National Association of Rocketry):** US hobby rocketry organization that publishes safety codes.
@@ -2064,8 +2064,8 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 - **Nodal analysis:** solving circuits by KCL at each node.
 - **Node:** point of zero motion in a standing wave; junction in a circuit.
 - **Normal force:** contact force perpendicular to a surface.
-- **NumPy:** Python array library.
 - **Nucleus, strong nuclear force:** the dense core of an atom, and the force that holds it together.
+- **NumPy:** Python array library.
 
 ### O–P
 - **Ohm (Ω), Ohm's law:** unit of resistance; $V = IR$.
@@ -2101,14 +2101,14 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 - **SciPy:** Python library for scientific computing.
 - **Semi-implicit (symplectic) Euler:** Euler variant using new velocity for position; conserves energy well.
 - **SI (International System of Units):** the metric system's official form.
+- **Sidereal day:** one rotation relative to the stars, about 23.93 h.
 - **Significant figures:** digits that carry real information.
 - **Simple harmonic motion (SHM):** sinusoidal oscillation from a restoring force proportional to displacement.
 - **Snell's law:** $n_1\sin\theta_1 = n_2\sin\theta_2$.
-- **Spectrometer:** instrument that splits light by wavelength, often with a grating or prism.
-- **SPICE:** family of circuit-simulation programs.
-- **Sidereal day:** one rotation relative to the stars, about 23.93 h.
 - **solve_ivp:** SciPy's adaptive ordinary differential equation solver.
 - **Specific heat ($c$):** energy per kg per kelvin.
+- **Spectrometer:** instrument that splits light by wavelength, often with a grating or prism.
+- **SPICE:** family of circuit-simulation programs.
 - **Stability margin:** CP minus CG distance, in calibers.
 - **Standing wave:** fixed pattern of nodes and antinodes.
 - **Stefan-Boltzmann law:** radiated power grows as $T^4$.
@@ -2127,8 +2127,8 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 - **Time dilation, length contraction:** moving clocks run slow; moving objects shorten.
 - **Torque ($\tau$):** twisting effect of a force, N·m.
 - **Total internal reflection:** complete reflection beyond the critical angle.
-- **Trapezoid rule:** approximating an area with straight-line segments (`np.trapezoid`).
 - **Transformer:** coils that change AC voltage by turns ratio.
+- **Trapezoid rule:** approximating an area with straight-line segments (`np.trapezoid`).
 - **Tripoli Rocketry Association:** US organization for high-power rocketry.
 
 ### U–Z
@@ -2136,9 +2136,9 @@ The best next step is a project. Fly the rocket, build a pendulum clock, measure
 - **uv:** fast Python package and project tool.
 - **Velocity:** rate of change of position, with direction.
 - **Watt (W):** SI unit of power, J/s.
-- **Weightlessness:** the sensation of free fall; gravity is still acting.
 - **Wavelength ($\lambda$):** distance between wave crests.
 - **Weathercocking:** an overstable rocket turning into the wind.
+- **Weightlessness:** the sensation of free fall; gravity is still acting.
 - **Wolfram Alpha:** online computational knowledge engine.
 - **Work:** energy transferred by a force over a distance.
 
