@@ -1077,7 +1077,7 @@ After one $\tau$ it's at 63%; after five, it's essentially full. Discharging is 
 
 A 10 kΩ resistor with a 100 μF capacitor gives $\tau = 10^4 \times 10^{-4} = 1.0\ \text{s}$: a simple timer. RC filters also set which frequencies pass, which is how audio tone controls and sensor smoothing work. *The "Pro Enough" Guide to Building Lasers, Sonar & Sensing Devices* puts these to work with real parts.
 
-> **Try It Yourself (10 mins):** (a) Three 1 kΩ resistors: find every resistance you can make with them. (b) Change $R_4$ in the code to 0 Ω (a short). Predict $V_B$ first. (c) How long until a 470 μF capacitor charged through 2.2 kΩ reaches 90% of the supply?
+> **Try It Yourself (10 mins):** (a) Three 1 kΩ resistors: find every resistance you can make with them. (b) Simulate a short at $R_4$ by setting it in the code to a tiny value like `1e-9` Ω (literally setting `R4 = 0` divides by zero in `1/R4`, a classic quirk of conductance-based nodal analysis). Predict $V_B$ first. (c) How long until a 470 μF capacitor charged through 2.2 kΩ reaches 90% of the supply?
 
 ### 23. Magnetism and Induction: Motors, Generators, Transformers
 
